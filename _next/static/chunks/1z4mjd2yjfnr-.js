@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,11578,a=>{"use strict";var b=a.i(71645);a.s(["default",0,function(){return(0,b.useEffect)(()=>{let a=a=>import(a).catch(()=>{});(async()=>{await a("/assets/system.js"),await a("/assets/motion/motion.js"),await a("/assets/layout/layout.js")})()},[]),null}])}]);

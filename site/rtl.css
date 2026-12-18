@@ -1,0 +1,40 @@
+/* RTL overrides for the taste kit (the kit itself is never edited). Loaded after the kit's CSS. */
+[dir="rtl"] { --display-tracking: 0; --display-tracking-xl: 0; }
+[dir="rtl"] :is(h1, h2, h3, h4, .t-stat, .btn, .nav__link, .t-label, .tab) { letter-spacing: 0; }
+[dir="rtl"] body { text-align: start; }
+
+/* arrows point the reading direction */
+[dir="rtl"] .m-arrow, [dir="rtl"] .card__link svg { transform: scaleX(-1); margin-right: 0; margin-left: -2px; }
+[dir="rtl"] .btn::after { margin-right: 0; margin-left: -2px; }
+[dir="rtl"] :is(.btn--arrow, .link):hover::after { transform: translateX(-3px); }
+[dir="rtl"] :is(a, button):hover > .m-arrow .m-arrow__head { transform: translateX(-3px); }
+
+/* nav */
+[dir="rtl"] .nav__toggle, [dir="rtl"] .nav:not(.is-open) .nav__actions { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .nav:not(.is-open) .nav__actions + .nav__toggle { margin-right: 0; }
+@media (min-width: 1024px) { [dir="rtl"] .nav__links { margin-right: 0; margin-left: var(--s-3); padding-right: 0; padding-left: var(--s-2); border-right: 0; border-left: 1px solid var(--line); } }
+[dir="rtl"] .nav__logo .mark, [dir="rtl"] .footer .nav__logo .mark { margin-right: 0; margin-left: 0.18em; }
+[dir="rtl"] .skip-link { left: auto; right: max(var(--gut), (100% - var(--container)) / 2); }
+
+/* text, rows, badges, forms */
+[dir="rtl"] .section-head--center, [dir="rtl"] .cta-type { text-align: right; }
+[dir="rtl"] .rows__value { text-align: left; }
+[dir="rtl"] .card--plan h3 .badge, [dir="rtl"] .credits > summary::after { margin-left: 0; margin-right: var(--s-2); }
+[dir="rtl"] .field__error::before { margin-right: 0; margin-left: var(--s-2); }
+[dir="rtl"] .footer__nav .socials { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .loop-pause, [dir="rtl"] button.ui-pause { right: auto; left: 12px; }
+[dir="rtl"] .ly-collage > button.loop-pause.loop-pause { right: auto; left: calc(4% + 12px); }
+[dir="rtl"] .hero__facts--col dd { text-align: left; }
+[dir="rtl"] .frame--lit > .frame__text { margin-right: 0; margin-left: auto; }
+[dir="rtl"] .pl-photo--end > img { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .app > .app__pane + .app__pane { border-left: 0; border-right: 1px solid var(--u-line); }
+[dir="rtl"] .credits > summary::after { content: "المصادر"; }
+
+/* hero collage: the window is cut by the frame's left edge in RTL */
+[dir="rtl"] .hero__art > .ly-piece--main { left: auto; right: var(--s-8); }
+[dir="rtl"] .hero__art > .ly-piece--note { left: auto; right: var(--s-6); text-align: right; }
+[dir="rtl"] .d-side { border-right: 0; border-left: 1px solid rgb(0 0 0 / .07); }
+[dir="rtl"] .d-row .num, [dir="rtl"] .d-row .when { text-align: left; }
+[dir="rtl"] .ly-piece--main .d-main { padding-inline-end: var(--ly-cut-room); }
+@media (max-width: 1023px) { [dir="rtl"] .hero__art > .ly-piece--main { right: var(--s-6); } [dir="rtl"] .hero__art > .ly-piece--note { right: var(--s-4); } }
+@media (max-width: 639px) { [dir="rtl"] .hero__art > .ly-piece--main { right: var(--s-4); } }

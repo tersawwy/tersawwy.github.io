@@ -1,0 +1,95 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f121350374.webp",
+   "files": [
+    "photo-f121350374-500.webp",
+    "photo-f121350374-960.webp",
+    "photo-f121350374.webp"
+   ],
+   "id": "f121350374",
+   "alt": "Egypt, Alexandria, The Corniche of Alexandria, Mediterranean Sea",
+   "by": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria,_The_Corniche_of_Alexandria,_Mediterranean_Sea.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f121350384.webp",
+   "files": [
+    "photo-f121350384-500.webp",
+    "photo-f121350384-960.webp",
+    "photo-f121350384.webp"
+   ],
+   "id": "f121350384",
+   "alt": "Egypt, Alexandria on the Mediterranean Sea",
+   "by": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria_on_the_Mediterranean_Sea.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f121350373.webp",
+   "files": [
+    "photo-f121350373-500.webp",
+    "photo-f121350373-960.webp",
+    "photo-f121350373.webp"
+   ],
+   "id": "f121350373",
+   "alt": "Egypt, Alexandria",
+   "by": "Vyacheslav Argenberg",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-c166.webp",
+   "files": [
+    "photo-c166-500.webp",
+    "photo-c166-960.webp",
+    "photo-c166.webp"
+   ],
+   "id": "c166",
+   "alt": "Cappuccino dusted with cinnamon in a white cup on a square saucer, croissant and water glass behind, window light",
+   "by": "Katerina Pavlickova",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Breakfast_on_a_table_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-c96.webp",
+   "files": [
+    "photo-c96-500.webp",
+    "photo-c96-960.webp",
+    "photo-c96.webp"
+   ],
+   "id": "c96",
+   "alt": "Hot water poured from a copper gooseneck kettle into a pour-over dripper, jars and cups on a pale table, seen from above",
+   "by": "Kim Sanso",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Manual_drip_(pour-over)_coffee.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-c7.webp",
+   "files": [
+    "photo-c7-500.webp",
+    "photo-c7-960.webp",
+    "photo-c7.webp"
+   ],
+   "id": "c7",
+   "alt": "Close-up of rosetta latte art in a white cup and saucer on a grey slate table",
+   "by": "Drew Coffman",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Latte_art_on_cappuccino_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
