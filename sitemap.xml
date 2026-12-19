@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
-<loc>https://studio.example/ar/</loc>
-<xhtml:link rel="alternate" hreflang="ar" href="https://studio.example/ar/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://studio.example/en/" />
+<loc>https://tersawwy.github.io/ar/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://tersawwy.github.io/ar/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://tersawwy.github.io/en/" />
 <lastmod>2026-12-17T00:00:00.000Z</lastmod>
 </url>
 <url>
-<loc>https://studio.example/ar/demos/restaurant/</loc>
-<xhtml:link rel="alternate" hreflang="ar" href="https://studio.example/ar/demos/restaurant/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://studio.example/en/demos/restaurant/" />
+<loc>https://tersawwy.github.io/ar/demos/restaurant/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://tersawwy.github.io/ar/demos/restaurant/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://tersawwy.github.io/en/demos/restaurant/" />
 <lastmod>2026-12-17T00:00:00.000Z</lastmod>
 </url>
 <url>
-<loc>https://studio.example/ar/demos/dashboard/</loc>
-<xhtml:link rel="alternate" hreflang="ar" href="https://studio.example/ar/demos/dashboard/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://studio.example/en/demos/dashboard/" />
+<loc>https://tersawwy.github.io/ar/demos/dashboard/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://tersawwy.github.io/ar/demos/dashboard/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://tersawwy.github.io/en/demos/dashboard/" />
 <lastmod>2026-12-17T00:00:00.000Z</lastmod>
 </url>
 <url>
-<loc>https://studio.example/en/</loc>
-<xhtml:link rel="alternate" hreflang="ar" href="https://studio.example/ar/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://studio.example/en/" />
+<loc>https://tersawwy.github.io/en/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://tersawwy.github.io/ar/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://tersawwy.github.io/en/" />
 <lastmod>2026-12-17T00:00:00.000Z</lastmod>
 </url>
 <url>
-<loc>https://studio.example/en/demos/restaurant/</loc>
-<xhtml:link rel="alternate" hreflang="ar" href="https://studio.example/ar/demos/restaurant/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://studio.example/en/demos/restaurant/" />
+<loc>https://tersawwy.github.io/en/demos/restaurant/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://tersawwy.github.io/ar/demos/restaurant/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://tersawwy.github.io/en/demos/restaurant/" />
 <lastmod>2026-12-17T00:00:00.000Z</lastmod>
 </url>
 <url>
-<loc>https://studio.example/en/demos/dashboard/</loc>
-<xhtml:link rel="alternate" hreflang="ar" href="https://studio.example/ar/demos/dashboard/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://studio.example/en/demos/dashboard/" />
+<loc>https://tersawwy.github.io/en/demos/dashboard/</loc>
+<xhtml:link rel="alternate" hreflang="ar" href="https://tersawwy.github.io/ar/demos/dashboard/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://tersawwy.github.io/en/demos/dashboard/" />
 <lastmod>2026-12-17T00:00:00.000Z</lastmod>
 </url>
 </urlset>

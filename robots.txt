@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://studio.example/sitemap.xml
+Sitemap: https://tersawwy.github.io/sitemap.xml

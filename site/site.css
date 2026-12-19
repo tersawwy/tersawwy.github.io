@@ -375,3 +375,59 @@ main > .section, main > section.section { padding-block: var(--padt) calc(var(--
 .demos__both p { margin: 0; flex: 1 1 280px; font-size: var(--t-body); }
 @media (max-width: 1023px) { .demo { grid-column: 1 / -1; } }
 @media (max-width: 639px) { .demo__stage { padding: var(--s-4); min-height: 0; } }
+
+/* ======== review round: length, demos first, mobile fixes ======== */
+main > .section, main > section.section, footer.closing { --padt: clamp(48px, 6vw, 84px); --padb: clamp(48px, 6vw, 84px); }
+.section-head { margin-bottom: var(--s-5); }
+.demos { margin-top: var(--s-5); }
+/* demos */
+.demos__h { font-size: clamp(36px, 5vw, 68px); line-height: 1.05; letter-spacing: var(--display-tracking); }
+.demos__proof { margin: var(--s-3) 0 0; font-size: var(--t-lead); color: var(--muted); max-width: 52ch; }
+.demo .btn--secondary { box-shadow: inset 0 0 0 1.5px var(--ink); background: transparent; }
+.demo__stage--rest { margin-bottom: 0; padding-bottom: 64px; }
+.demo__anim .oc { overflow: visible; }
+.demo__anim .oc > :first-child { border-radius: 24px; overflow: hidden; }
+.demo__anim .oc-ctl { inset-block-end: -56px; inset-inline-end: 0; }
+.demo__stage--dash { padding-bottom: 64px; }
+/* built for Egypt: compact band */
+.statement .mo-gt__type { font-size: clamp(52px, 7.5vw, 104px) !important; }
+/* business mock: label and amount never touch */
+.biz-mock__row { gap: 20px; align-items: baseline; } .biz-mock__row > span:first-child { flex: 1 1 auto; min-width: 0; } .biz-mock__row .num { flex: none; white-space: nowrap; }
+/* tap targets 44px */
+.nav__link, .tab, .footer__col a, .t-link, .link, .acc__btn, .pager a { min-height: 44px; display: inline-flex; align-items: center; }
+.tab { padding-block: 10px; }
+.link, a.link, .biz__text > a, .demos a:not(.btn), .biz__text a:not(.btn) { min-height: 44px; display: inline-flex; align-items: center; }
+.oc-ctl button { width: 44px; height: 44px; }
+/* phone: room for the WhatsApp button, scroll hint on the chip row */
+@media (max-width: 639px) {
+  main { padding-bottom: 88px; }
+  .biz__text .tabs { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); padding-inline-end: 48px; }
+  :root[dir="rtl"] .biz__text .tabs { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent); }
+}
+/* length cuts */
+.bento .svc-ui { min-height: 200px !important; padding: 14px; }
+.bento .svc-site__tiles span { padding-block: 34px 10px; }
+.bento .svc-pos__bars { height: 120px; }
+.bento { row-gap: var(--s-6); }
+.card--plan .panel--sm { display: none; }
+.nav__logo, .hero .pause, [aria-label*="ause"], .credits summary { min-height: 44px; display: inline-flex; align-items: center; }
+.footer__col ul { gap: 0; }
+@media (max-width: 639px) {
+  .bento .svc-ui, .svc-wide > .svc-ui { display: none; }
+  .bento > .card { padding-block: var(--s-4); }
+  .biz__list { display: none; }
+  main > .section, main > section.section, footer.closing { --padt: 40px; --padb: 40px; }
+  .pkg__list li:nth-child(n+3) { display: none; }
+  .proc-ui, .rail__visual { display: none; }
+  .ui.biz-mock { max-height: 220px; overflow: hidden; }
+}
+.biz-mock__row { padding-block: 16px; }
+.biz-mock__body { padding-bottom: var(--s-4); }
+
+@media (min-width: 640px) { main > .hero, main > section.hero { height: auto !important; min-height: min(780px, 100svh) !important; } }
+footer.closing .closing__links { padding-top: 0; }
+footer.closing { --padt: 32px; --padb: 28px; }
+.acc__item summary, .acc__item > button { padding-block: 16px; }
+.rail { gap: var(--s-4); } .proc-row { padding-block: var(--s-3); }
+.section-head { margin-bottom: var(--s-4); }
+@media (max-width: 639px) { .biz__frame { min-height: 0 !important; height: auto !important; aspect-ratio: auto !important; padding-block: var(--s-4); } }
