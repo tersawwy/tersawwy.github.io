@@ -30,11 +30,5 @@
 [dir="rtl"] .app > .app__pane + .app__pane { border-left: 0; border-right: 1px solid var(--u-line); }
 [dir="rtl"] .credits > summary::after { content: "المصادر"; }
 
-/* hero collage: the window is cut by the frame's left edge in RTL */
-[dir="rtl"] .hero__art > .ly-piece--main { left: auto; right: var(--s-8); }
-[dir="rtl"] .hero__art > .ly-piece--note { left: auto; right: var(--s-6); text-align: right; }
-[dir="rtl"] .d-side { border-right: 0; border-left: 1px solid rgb(0 0 0 / .07); }
-[dir="rtl"] .d-row .num, [dir="rtl"] .d-row .when { text-align: left; }
-[dir="rtl"] .ly-piece--main .d-main { padding-inline-end: var(--ly-cut-room); }
-@media (max-width: 1023px) { [dir="rtl"] .hero__art > .ly-piece--main { right: var(--s-6); } [dir="rtl"] .hero__art > .ly-piece--note { right: var(--s-4); } }
-@media (max-width: 639px) { [dir="rtl"] .hero__art > .ly-piece--main { right: var(--s-4); } }
+/* the kit pins its interface pieces to the left */
+[dir="rtl"] .ui { text-align: start; }

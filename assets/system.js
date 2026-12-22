@@ -136,7 +136,8 @@ function tabs() {
     tabs.forEach((t, i) => {
       t.addEventListener('click', () => select(t));
       t.addEventListener('keydown', e => {
-        const d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+        const rtl = document.documentElement.dir === 'rtl'; // the next tab sits to the left in Arabic
+        const d = e.key === (rtl ? 'ArrowLeft' : 'ArrowRight') || e.key === 'ArrowDown' ? 1 : e.key === (rtl ? 'ArrowRight' : 'ArrowLeft') || e.key === 'ArrowUp' ? -1 : 0;
         if (!d) return;
         e.preventDefault();
         select(tabs[(i + d + tabs.length) % tabs.length], true);

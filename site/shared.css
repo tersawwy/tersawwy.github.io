@@ -18,5 +18,6 @@
 .demo-banner button { display: inline-grid; place-items: center; width: 28px; height: 28px; border: 0; border-radius: 6px; background: transparent; color: inherit; cursor: pointer; }
 .demo-banner button:hover { background: rgb(255 255 255 / .14); }
 .demo-banner button:focus-visible { outline: 2px solid #f3f8f8; outline-offset: 1px; }
-.wa-float { transition: transform .18s ease, opacity .18s ease; }
-@media (max-width: 639px) { .wa-float.is-away { opacity: 0; transform: translateY(16px); pointer-events: none; } }
+.wa-float { transition: transform .18s ease, opacity .18s ease, visibility .18s; }
+@media (max-width: 639px) { .wa-float.is-away { opacity: 0; visibility: hidden; transform: translateY(16px); pointer-events: none; } }
+body:has(.nav.is-open) .wa-float { visibility: hidden; }
